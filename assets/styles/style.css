@@ -1,0 +1,39 @@
+
+
+.header, 
+main section,
+.footer-content {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 1366px;
+}
+
+.header, 
+.footer-content {
+    margin: 0 auto;
+}
+
+main section {
+    margin: 80px auto 0;
+    padding: 72px;
+    box-sizing: border-box;
+}
+
+.footer-content {
+    box-sizing: border-box;
+    padding: 40px 72px 72px;
+}
+
+@media screen and (max-width: 1024px) {
+
+    main section {
+        margin: 48px auto 0;
+        padding: 0px 24px;
+        box-sizing: border-box;
+    }
+
+    .footer-content {
+        box-sizing: border-box;
+        padding: 20px 20px 40px;
+    }
+}

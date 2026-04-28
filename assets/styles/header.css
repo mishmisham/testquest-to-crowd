@@ -1,0 +1,238 @@
+header {
+    position: relative;
+}
+
+#main-banner {
+    background: url('../img/banner-background.png');
+}
+
+.header {
+    position: relative;
+}
+
+.header_chess {
+    display: none;
+    position: absolute;
+    width: 80px;
+    bottom: 18px;
+    right: 4%;
+}
+
+.header-image {
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    width: 1600px;
+    height: 100%;
+    max-height: 100%;
+    max-width: 100%;
+    top: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    z-index: 0;
+}
+
+.header-image_mobile {
+    display: none;
+}
+
+.header-image_desktop {
+    display: flex;
+}
+
+.header-content {
+    display: flex;
+    flex-direction: column;
+    padding: 24px 0 0 72px;
+    width: min-content; 
+    inline-size: max-content; 
+    max-width: 100%;
+    position: relative;
+    z-index: 2;
+    box-sizing: border-box;
+}
+
+.header-content_logo {
+    display: flex;
+    text-decoration: none;
+    margin: 0 auto 62px 0;
+}
+
+.header-content_logo-images {
+    display: flex;
+
+    svg {
+        width: 21.65px;
+        height: 31.18px;
+        margin-right: 2px;
+    }
+}
+
+.header-content_logo-text {
+    display: flex;
+    flex-direction: column;
+    margin-left: 4px;
+    margin-top: -1px;
+}
+
+.header-content_logo-text-line {
+    text-transform: uppercase;
+    color: #595653;
+    font-family: 'Golos text';
+    font-weight: 700;
+    font-size: 16.5px; 
+    line-height: 100%;
+}
+
+.header-content_title {
+    display: flex;
+    flex-direction: column;
+    text-transform: uppercase;
+    width: fit-content;
+    margin-bottom: 24px;
+
+    span {
+        width: 100%;
+        display: flex;
+        line-height: 110%;
+    }
+}
+
+.header-content_title-text--left {
+    justify-content: flex-start;
+}
+
+.header-content_title-text--centered {
+    justify-content: center;
+}
+
+.header-content_subtitle {
+    width: 100%;
+    margin-bottom: 40px;
+
+    p {
+        font-family: 'Golos text';
+        font-size: 18px;
+        line-height: 130%;
+        padding: 0;
+        color: #313131;
+        text-align: center;
+        width: 100%;
+    }
+}
+
+.header-content_nav {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 130px;
+
+    a {
+        text-decoration: none;
+        transform: .15s linear;
+    }
+}
+
+.nav-button {
+    box-sizing: border-box;
+    font-size: 16px;
+    font-family: 'Golos text';
+    width: 264px;
+    padding: 10px 48px;
+    border: 1px solid #1F1F1F;
+    border-radius: 48px;
+    text-align: center;
+}
+
+.nav-button--inversed {
+    background: #1F1F1F;
+    color: #fff;
+}
+
+.nav-button--inversed:hover {
+    background: #FBCE51;
+    border: 1px solid #FBCE51;
+    color: #1F1F1F;
+}
+
+.nav-button--transparent {
+    background: none;
+    color: #1F1F1F;
+}
+
+.nav-button--transparent:hover {
+    background: #1F1F1F;
+    color: #FFF;
+}
+
+@media screen and (max-width: 1366px) {
+    .header-content {
+        padding: 24px 24px 0 24px;
+    }
+}
+
+@media screen and (max-width: 1190px) {
+    .header-image { 
+        width: 100%;
+        height: auto;
+        top: auto;
+        bottom: 0;
+    }
+
+    .header-content {
+        width: 100%;
+        align-content: center;
+        align-items: center;
+    }
+
+    .header-image_desktop {
+        max-width: 100%;
+        object-fit: contain;
+    }
+
+    .header-content_nav {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .nav-button {
+        width: calc(100% - 24px);
+        margin-bottom: 24px;
+    }
+
+    .nav-button--transparent {
+        background: rgba(255,255,255,.9);
+        border: 1px solid rgba(255,255,255,.9);
+        color: #1F1F1F;
+    }
+
+    .nav-button--transparent:hover {
+        border: 1px solid #1F1F1F;
+    }
+}
+
+@media screen and (max-width: 720px) {
+    .header {
+        padding-bottom: 240px;
+    }
+    .header-image {
+        justify-content: flex-start;
+    }
+
+    .header-content_subtitle p {
+        display: inline;
+    }
+
+    .header-image_mobile {
+        display: flex;
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        object-position: bottom;
+    }
+
+    .header-image_desktop {
+        display: none;
+    }
+}

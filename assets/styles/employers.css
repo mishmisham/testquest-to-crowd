@@ -1,0 +1,131 @@
+
+.employers {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 140px;
+    position: relative;
+}
+
+.employers h1 {
+    margin-bottom: 60px;
+}
+
+.employers_controls {
+    position: absolute;
+    top: 90px;
+    right: 90px;
+}
+
+.employers_list {
+    display: flex;
+    width: 100%;
+    overflow: hidden;
+}
+
+.employers_list-employer {
+    min-width: 33.333333%;
+    width: 33.333333%;
+    display: flex;
+    flex-direction: column;
+}
+
+.employers_list-employer-photo {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    margin-bottom: 28px;
+}
+
+.employers_list-employer-photo svg {
+    width: 320px;
+    min-width: 320px;
+    height: 320px;
+    margin: auto;
+}
+
+.employers_list-employer-name {
+    width: 100%;
+    text-align: center;
+    font-size: 24px;
+    font-family: 'Golos text';
+    font-weight: 400;
+    margin-bottom: 6px;
+    color: #313131;
+}
+
+.employers_list-employer-status {
+    width: 100%;
+    text-align: center;
+    font-size: 20px;
+    font-family: 'Golos text';
+    font-weight: 400;
+    margin-bottom: 6px;
+    color: #313131;
+    opacity: 0.6;
+    margin-bottom: 20px;
+}
+
+.employers_list-employer-about {
+    width: 100%;
+    text-align: center;
+}
+
+.employers_list-employer-about button {
+    outline: none;
+    text-align: center;
+    background: none;
+    border: 1px solid #3057A2;
+    color: #3057A2;
+    font-size: 16px;
+    font-family: 'Golos text';
+    font-weight: 500;
+    padding: 6px 12px 9px;
+    border-radius: 24px;
+    line-height: 16px;
+    cursor: pointer;
+    transition: .15s linear;
+}
+
+.employers_list-employer-about button:hover {
+    background: #3057A2;
+    color: #fff;
+}
+
+@media screen and (max-width: 1239px) {
+    .employers_list-employer {
+        width: 50%;
+        min-width: 50%;
+        max-width: 50%;
+    }
+
+    .employers_list-employer-photo {
+        padding: 0 24px;
+        box-sizing: border-box;
+    }
+
+    .employers_list-employer-photo svg {
+        width: 100%;
+        max-width: 100%;
+        min-width: 100%;
+    }
+
+    .employers_controls {
+        position: relative;
+        top: 0;
+        right: 0;
+        order: 3;
+        margin-top: 24px;
+    }
+}
+
+@media screen and (max-width: 840px) {
+    .employers_list-employer {
+        width: 100%;
+        max-width: 100%;
+        min-width: 100%;
+    }
+
+}

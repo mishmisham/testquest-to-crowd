@@ -1,0 +1,76 @@
+
+@font-face {
+    font-family: 'Golos text';
+    font-style: normal;
+    font-weight: 700;
+    src: url('../fonts/GolosText-Bold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Golos text';
+    font-style: normal;
+    font-weight: 600;
+    src: url('../fonts/GolosText-SemiBold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Golos text';
+    font-style: normal;
+    font-weight: 500;
+    src: url('../fonts/GolosText-Medium.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Golos text';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/GolosText-Regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Merriweather-Regular';
+    src: url('../fonts/Merriweather_36pt-Regular.ttf') format('truetype');
+    font-weight: 400; font-style: normal;
+}
+
+@font-face {
+    font-family: 'Merriweather-Regular-Mid';
+    src: url('../fonts/Merriweather_48pt-Regular.ttf') format('truetype');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Merriweather-Regular-Large';
+    src: url('../fonts/Merriweather_96pt-Regular.ttf') format('truetype');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Merriweather-Regular-Max';
+    src: url('../fonts/Merriweather_120pt-Regular.ttf') format('truetype');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Merriweather-Bold';
+    src: url('../fonts/Merriweather_36pt-Bold.ttf') format('truetype');
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: 'Merriweather-Bold-Mid';
+    src: url('../fonts/Merriweather_48pt-Bold.ttf') format('truetype');
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: 'Merriweather-Large';
+    src: url('../fonts/Merriweather_96pt-Bold.ttf') format('truetype');
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: 'Merriweather-Bold-Max';
+    src: url('../fonts/Merriweather_120pt-Bold.ttf') format('truetype');
+    font-weight: 700;
+}

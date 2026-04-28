@@ -1,0 +1,223 @@
+
+.support {
+    display: flex;
+    flex-direction: column;
+}
+
+.support_intro {
+    display: flex;
+    margin-bottom: 80px;
+}
+
+.support_intro h2 {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.support_intro-title--accent {
+    color: #F54932;
+    display: flex;
+    white-space: nowrap;
+}
+
+#support_intro-title-part-1 {
+    order: 1;
+    width: calc(100% - 35%);
+    padding-right: 32px;
+    box-sizing: border-box;
+}
+
+#support_intro-title-part-2 {
+    order: 2;
+}
+
+.support_intro-banner {
+    position: absolute;
+    width: 34%;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+}
+
+.support_details {
+    display: flex;
+    align-content: flex-start;
+    align-items: flex-start;
+}
+
+.support_details-banner {
+    margin-top: -24px;
+    margin-left: -24px;
+    width: calc(40% + 48px);
+    height: auto;
+    object-fit: contain;
+}
+
+.support_details-content {
+    margin-top: 24px;
+    width: calc(100% - calc(40% + 48px));
+    display: flex;
+    flex-direction: column;
+    padding-left: 24px;
+    box-sizing: border-box;
+}
+
+.support_details-content h2 {
+    max-width: 100%;
+    margin-bottom: 60px;
+}
+
+.support_details-content h2 span {
+    display: inline;
+    white-space: break-spaces;
+}
+
+.support_details-table {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 48px;
+}
+
+.support_details-table-row {
+    display: flex;
+    height: 56px;
+    align-items: center;
+    align-content: center;
+    border-bottom: 1px solid #D0D0D0;
+}
+
+.support_details-table-row:first-of-type {
+    height: 42px;
+}
+
+.support_details-table-row:last-of-type {
+    border-bottom: 0;
+    height: 42px;
+}
+
+.support_details-table-col {
+    min-width: 45%;
+    height: 100%;
+    display: flex;
+    align-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.support_details-table-row:first-of-type .support_details-table-col {
+    align-content: flex-start;
+    align-items: flex-start;
+}
+
+.support_details-table-row:last-of-type .support_details-table-col {
+    align-content: flex-end;
+    align-items: flex-end;
+}
+
+.support_details-table-col:first-of-type {
+    border-right: 1px solid #D0D0D0;
+}
+
+.support_details-table-col:last-of-type {
+    padding-left: 16px;
+}
+
+.support_details-table-col:first-of-type .support_details-table-text {
+    opacity: 0.7;
+}
+
+.support_details-table-text {
+    font-family: 'Golos text';
+    font-size: 20px;
+    color: #313131;
+    font-weight: 400;
+}
+
+.support_details-table-text strong {
+    font-weight: 600;
+}
+
+.support_details-table-text strike {
+    text-decoration-color: #F54932;
+}
+
+.support_details-information {
+    color: #3057A2;
+    font-family: 'Golos text';
+    font-size: 20px;
+}
+
+@media screen and (max-width: 1366px) {
+
+    .support_details-table-row {
+        flex-direction: column;
+        height: auto!important;
+        padding: 12px 0;
+    }
+
+    .support_details-table-col {
+        width: 100%;
+        border: 0!important;
+        padding: 0!important;
+    }
+
+
+}
+
+@media screen and (max-width: 900px) {
+    .support {
+        margin-bottom: 120px;
+    }
+
+    #support_intro-title-part-1 {
+        order: 1;
+        width: 100%;
+    }
+
+    .support_intro-banner {
+        position: relative;
+        width: calc(100% - 48px);
+        margin: 24px auto;
+        order: 2;
+    }
+
+    #support_intro-title-part-2 {
+        width: 100%;
+        order: 3;
+    }
+
+    .support_details-content {
+        width: 100%;
+        padding: 0;
+    }
+
+    .support_details {
+        flex-direction: column;
+    }
+
+    .support_details-banner {
+        margin-top: 0;
+        margin-left: 0;
+        /* margin-left: -24px; */
+        width: 100%;
+    }
+
+    .support_intro-title--accent {
+        display: inline;
+        white-space: break-spaces;
+    }
+
+    .support_intro {
+        margin-bottom: 34px;
+    }
+
+    .support_details-content h2 {
+        margin-bottom: 44px;
+    }
+
+    .support_details-table {
+        margin-bottom: 20px;
+    }
+}

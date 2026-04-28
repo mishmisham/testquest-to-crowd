@@ -1,0 +1,42 @@
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.slogans-container {
+    display: flex;
+    align-content: center;
+    align-items: center;
+    overflow: hidden;
+    white-space: nowrap;
+    background: #F54932;
+    padding: 19px 0 15px;
+}
+
+.slogans-content {
+    display: flex;
+    align-content: center;
+    align-items: center;
+    animation: marquee 40s linear infinite; /* 10s - скорость */
+    font-family: 'Merriweather';
+    font-weight: 400;
+    font-size: 22px;
+    text-transform: uppercase;
+    color: #fff;
+    line-height: 22px;
+    margin-top: 2px;
+    width: max-content;
+}
+
+.slogans-content-divider {
+    color: #fff;
+    line-height: 24px;
+    font-family: 'Merriweather';
+    font-size: 16px;
+    padding: 0 16px 0 12px;
+}
+
+.slogans-container:hover .slogans-content {
+    animation-play-state: paused;
+}
